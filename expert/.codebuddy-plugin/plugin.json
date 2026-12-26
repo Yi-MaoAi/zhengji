@@ -1,0 +1,46 @@
+{
+  "name": "zhengji",
+  "version": "0.1.0",
+  "description": "A book-to-expert forge that distills uploaded books into structured knowledge cards and publishes WorkBuddy experts plus GitHub Skills.",
+  "author": {
+    "name": "KouZiQiang",
+    "email": "lyxiaokou@126.com"
+  },
+  "homepage": "https://github.com/Yi-MaoAi/zhengji",
+  "license": "Source-Available (Zhengji Community License v1.0)",
+  "keywords": ["book-distillation", "skill-forge", "workbuddy", "expert", "knowledge-base"],
+  "agents": ["./agents/zhengji.md"],
+
+  "expertType": "agent",
+  "agentName": "zhengji",
+
+  "displayName": {
+    "en": "Zhengji",
+    "zh": "蒸籍"
+  },
+  "profession": {
+    "en": "Skill & Expert Forge",
+    "zh": "技能制作师"
+  },
+  "displayDescription": {
+    "en": "Upload a book with your goal and scenario; distill structured cards and ship a WorkBuddy expert and GitHub Skill.",
+    "zh": "上传书籍并说清目的与场景，蒸馏模型卡并生成可发布的 WorkBuddy 专家与 GitHub 技能。"
+  },
+  "avatar": "avatars/zhengji.png",
+  "categoryId": "12-IndustryConsultant",
+  "defaultInitPrompt": {
+    "zh": "我上传了一本书，想用它做一个帮用户解决实际问题的专家",
+    "en": "I uploaded a book and want to turn it into an expert that solves real problems"
+  },
+  "plugin": "zhengji",
+  "tags": [
+    { "en": "Book Distillation", "zh": "书籍蒸馏" },
+    { "en": "Skill Authoring", "zh": "技能制作" },
+    { "en": "Expert Co-Creation", "zh": "专家共创" }
+  ],
+  "quickPrompts": [
+    { "zh": "我上传了一本书，想用它做一个帮用户解决实际问题的专家", "en": "I uploaded a book and want to turn it into an expert that solves real problems" },
+    { "zh": "帮我把这本书蒸馏成结构化模型卡，并生成预期使用验证包", "en": "Distill this book into structured cards and produce a pre-build validation pack" },
+    { "zh": "把做好的 Skill 和 WorkBuddy 专家发布到 GitHub", "en": "Publish the Skill and WorkBuddy expert to GitHub" }
+  ]
+}

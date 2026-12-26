@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use 蒸籍 · Zhengji Skill Forge, please cite it as below."
+title: "蒸籍 · 技能制作 (Zhengji Skill Forge)"
+version: 0.1.0
+date-released: 2026-12-26
+authors:
+  - family-names: "Kou"
+    given-names: "ZiQiang"
+    name: "KouZiQiang"
+    email: "lyxiaokou@126.com"
+repository-code: "https://github.com/Yi-MaoAi/zhengji"
+url: "https://github.com/Yi-MaoAi/zhengji"
+license: "LicenseRef-Zhengji-Community-1.0"
+keywords:
+  - book-distillation
+  - skill-forge
+  - workbuddy
+  - expert
+  - knowledge-base

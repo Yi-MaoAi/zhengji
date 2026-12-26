@@ -1,0 +1,46 @@
+{
+  "name": "{{SLUG}}",
+  "version": "0.1.0",
+  "description": "{{DESCRIPTION_EN}}",
+  "author": {
+    "name": "{{AUTHOR}}",
+    "email": "{{AUTHOR_EMAIL}}"
+  },
+  "homepage": "https://github.com/{{GITHUB_OWNER}}/{{SLUG}}",
+  "license": "Source-Available ({{LICENSE_NAME}})",
+  "keywords": {{KEYWORDS_JSON}},
+  "agents": ["./agents/{{SLUG}}.md"],
+
+  "expertType": "agent",
+  "agentName": "{{SLUG}}",
+
+  "displayName": {
+    "en": "{{ZH_NAME_EN}}",
+    "zh": "{{ZH_NAME}}"
+  },
+  "profession": {
+    "en": "{{PROFESSION_EN}}",
+    "zh": "{{PROFESSION_ZH}}"
+  },
+  "displayDescription": {
+    "en": "{{DISPLAY_DESC_EN}}",
+    "zh": "{{DISPLAY_DESC_ZH}}"
+  },
+  "avatar": "avatars/{{SLUG}}.png",
+  "categoryId": "{{CATEGORY_ID}}",
+  "defaultInitPrompt": {
+    "zh": "{{QUICK_PROMPT_1_ZH}}",
+    "en": "{{QUICK_PROMPT_1_EN}}"
+  },
+  "plugin": "{{SLUG}}",
+  "tags": [
+    { "en": "{{TAG_1_EN}}", "zh": "{{TAG_1_ZH}}" },
+    { "en": "{{TAG_2_EN}}", "zh": "{{TAG_2_ZH}}" },
+    { "en": "{{TAG_3_EN}}", "zh": "{{TAG_3_ZH}}" }
+  ],
+  "quickPrompts": [
+    { "zh": "{{QUICK_PROMPT_1_ZH}}", "en": "{{QUICK_PROMPT_1_EN}}" },
+    { "zh": "{{QUICK_PROMPT_2_ZH}}", "en": "{{QUICK_PROMPT_2_EN}}" },
+    { "zh": "{{QUICK_PROMPT_3_ZH}}", "en": "{{QUICK_PROMPT_3_EN}}" }
+  ]
+}

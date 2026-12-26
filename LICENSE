@@ -1,0 +1,56 @@
+Zhengji Community License v1.0 (Source-Available)
+
+Copyright (c) 2026 KouZiQiang <lyxiaokou@126.com>
+
+1. GRANT OF RIGHTS
+   Subject to the conditions below, the copyright holder grants you a
+   non-exclusive, non-transferable, royalty-free license to use, copy,
+   modify, and redistribute this software and its accompanying materials
+   ("Software") for NON-COMMERCIAL purposes, including private study,
+   personal decision support, education, and open-source non-commercial
+   research.
+
+2. COMMERCIAL USE
+   Any commercial use — including but not limited to offering the Software
+   as a paid service, embedding it in a commercial product, reselling
+   derived works, or providing paid consulting primarily based on the
+   Software — requires prior written authorization from the copyright
+   holder at <lyxiaokou@126.com>. Authorization terms depend on the legal
+   entity type and scope of use.
+
+3. THIRD-PARTY CONTENT AND BOUNDARIES
+   The Software may be used to process books provided by the user. The
+   repository itself contains ONLY self-authored prompts, SOPs, templates,
+   scripts, tests, and documentation, plus limited references to the
+   public-domain classical text 《孙子兵法》 in the Pojing case study. It
+   does NOT include any source book scan, OCR full text, modern commentary,
+   or illustrations, whose copyright belongs to their respective holder(s)
+   (e.g. 济南不知文化传播有限公司 for the Pojing source PDF).
+   You must not reconstruct, upload, or redistribute those protected
+   materials through this repository.
+
+4. RESTRICTIONS
+   You may not sublicense, sell, remove copyright or license notices, use
+   the project name or trademarks for endorsement, or use the Software for
+   unlawful purposes (including fraud, deception, espionage, or infringement
+   of others' privacy).
+
+5. CONTRIBUTIONS
+   Contributions are accepted under the same license. By submitting a
+   contribution you confirm you have the right to license it on these terms.
+
+6. DATA AND DISCLAIMER
+   The Software provides authoring and decision-support ideas only and does
+   not constitute legal, financial, medical, or investment advice.
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+
+7. TERMINATION
+   Violation of this license automatically terminates the rights granted,
+   and you must cease use and distribution of the Software.
+
+8. SWITCHING TO OSI OPEN SOURCE
+   To convert this project to MIT or another OSI-approved license, the
+   copyright holder may replace this LICENSE file with the new license text
+   and update the license field in README.md and plugin.json.
+
+SPDX-License-Identifier: LicenseRef-Zhengji-Community-1.0
