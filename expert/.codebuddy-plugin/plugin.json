@@ -1,6 +1,6 @@
 {
   "name": "zhengji",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A book-to-expert forge that distills uploaded books into structured knowledge cards and publishes WorkBuddy experts plus GitHub Skills.",
   "author": {
     "name": "KouZiQiang",
